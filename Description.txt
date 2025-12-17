@@ -1,0 +1,20 @@
+Realizar la implementación de un árbol sintáctico que acepte la gramática abajo indicada. El árbol debe de permitir el recorrido PreOrder, InOrder y PostOrder para visualizar el árbol creado.
+Entrada: cadena a validar ejemplos (ingreso solo dígitos):
+5+3*9+3-9/1 (aceptado)
+5++1*1/ (rechazado)
+Salida para cadena aceptada:
+539*+3+91/- (PostOrder)
+-++5*393/91 (PreOrder)
+5+3*9+3-9/1 (InOrder)
+Salida para cadenas no aceptadas, generar el error.
+Proceso: Recorrer cadena de entrada y crear el árbol según gramática. Posterior realizar los recorridos
+
+Gramática:
+
+E→E+T|E-T|T
+
+T→T∗F|T/F|F
+
+F→Digito
+
+Entrega: El alumno deberá de subir al portal el archivo "ArbolSintactico.java"
